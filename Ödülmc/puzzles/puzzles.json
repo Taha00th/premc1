@@ -1,0 +1,69 @@
+[
+  {
+    "id": "p1-vigenere",
+    "title": "Vigenère Kapısı",
+    "bodyHtml": "<p>Şifreli metin: <strong>mmnrip</strong>. Anahtar: <em>key</em>. <a href=\"puzzles/clues/vigenere.html\" target=\"_blank\">İpucu</a></p>",
+    "answer": "cipher",
+    "hint": "Vigenère anahtarı: key",
+    "nextId": "p2-caesar"
+  },
+  {
+    "id": "p2-caesar",
+    "title": "Caesar Şifresi",
+    "bodyHtml": "<p>Metin Caesar ile kaydırılmış: <strong>khoor</strong>. Anahtar: 3 (her harfi 3 öteleyin). <a href=\"puzzles/clues/caesar.html\" target=\"_blank\">İpucu</a></p>",
+    "answer": "hello",
+    "hint": "Shift = 3",
+    "nextId": "p3-base64"
+  },
+  {
+    "id": "p3-base64",
+    "title": "Base64 İzleri",
+    "bodyHtml": "<p>Base64 kodu: <strong>cHV6emxl</strong>. Decode et. <a href=\"puzzles/clues/base64.html\" target=\"_blank\">İpucu</a></p>",
+    "answer": "puzzle",
+    "hint": "Base64 decode yapın",
+    "nextId": "p4-stego"
+  },
+  {
+    "id": "p4-stego",
+    "title": "Steganografi (SVG)",
+    "bodyHtml": "<p>Bir SVG görsel içinde yorumda gizli bir kelime saklı. Kaynağı (view source) incele. <a href=\"puzzles/clues/stego.html\" target=\"_blank\">Görseli Aç</a></p>",
+    "answer": "atlas",
+    "hint": "SVG yorumuna bakın",
+    "nextId": "p5-morse"
+  },
+  {
+    "id": "p5-morse",
+    "title": "Morse Kapısı",
+    "bodyHtml": "<p>Morse kodu: <strong>-- .- --.. .</strong>. Çevirince hangi kelime çıkıyor? <a href=\"puzzles/clues/morse.html\" target=\"_blank\">İpucu</a></p>",
+    "answer": "maze",
+    "hint": "Morse: -- = M, .- = A, --.. = Z, . = E",
+    "nextId": "p6-comment"
+  },
+  {
+    "id": "p6-comment",
+    "title": "Gizli Yorum",
+    "bodyHtml": "<p>Bu adımda sayfanın kaynak kodunda bir ipucu var. Açılan ipucu sayfasının HTML yorumlarına bakın: <a href=\"puzzles/clues/comment.html\" target=\"_blank\">İpucu Sayfası</a></p>",
+    "answer": "riddle",
+    "hint": "Sayfanın <em>view source</em> (kaynak) kısmında HTML yorumunda gizli bir kelime var.",
+    "nextId": "p7-logic"
+  },
+  {
+    "id": "p7-logic",
+    "title": "Mantık Bulmacası",
+    "bodyHtml": "<p>Üç kaşif (A, B, C) günde farklı sürelerde yürürler. A, B'den 2 saat fazla yürür; C, A'dan 1 saat az yürür. Toplam yürüyüş süresi 12 saat ise A kaç saat yürümüştür? (Tek kelime cevap.)</p>",
+    "answer": "5",
+    "hint": "A = B + 2; C = A -1; A+B+C =12",
+    "nextId": "p8-final"
+  },
+  {
+    "id": "p8-final",
+    "title": "Final",
+    "body": "Tebrikler! Son bulmacayı çözdünüz. Final ödülünü almak için doğru kelimeyi girin.",
+    "answer": "mayonez",
+    "hint": "Minecraft Prosu Tanıdıkların 7 harf Ve M harfi ile başlıyo.",
+    "reward": {
+      "type": "text",
+      "text": "Tebrikler — Artık PreMc Sahibisiniz: unrankedself1538@hotmail.com:unrankedselfpass13781"
+    }
+  }
+]

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bulmaca — Gizemli Olay</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg">
+  <main class="container puzzle-layout">
+    <nav class="topbar">
+      <a href="index.html" class="muted">← Ana Sayfa</a>
+    </nav>
+
+    <aside class="sidebar">
+      <h4>Bulmacalar</h4>
+      <ul id="puzzleList" class="puzzle-list">
+        <!-- doldurulacak -->
+      </ul>
+      <p class="muted small">Her bulmacanın ipuçları sayfalarda saklıdır. Başarılar.</p>
+    </aside>
+
+    <section class="main-area">
+      <article class="card">
+        <h2 id="puzzle-title">Yükleniyor...</h2>
+        <div id="puzzle-body" class="puzzle-body">Lütfen bekleyin.</div>
+
+        <label for="answer">Cevabın:</label>
+        <input id="answer" autocomplete="off" placeholder="Cevabı buraya yaz" />
+        <div class="controls">
+          <button id="checkBtn" class="btn">Kontrol Et</button>
+          <button id="hintBtn" class="btn ghost">İpucu</button>
+        </div>
+
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+      </article>
+
+      <div id="rewardModal" class="modal hidden">
+        <div class="modal-card">
+          <h3>Tebrikler — Doğru!</h3>
+          <p id="rewardText">Ödül yükleniyor...</p>
+          <button id="closeReward" class="btn">Kapat</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script src="assets/js/puzzle.js"></script>
+</body>
+</html>

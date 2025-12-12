@@ -1,0 +1,66 @@
+/* Gizemli ve profesyonel bir tema */
+:root{
+  --bg:#0b0c10;
+  --card:#0f1720;
+  --muted:#9aa5b1;
+  --accent:#7b61ff;
+  --glass: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#071018 0%, #0b0c10 60%);color:#e6eef6}
+.container{max-width:900px;margin:48px auto;padding:24px}
+.hero{text-align:center;padding:48px 24px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+.hero-main{padding:28px 18px}
+.hero-grid{display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:center}
+.hero-left h1{font-size:2.4rem;margin-bottom:8px}
+.lead{font-size:1.05rem;color:var(--muted);margin-bottom:12px}
+.hero-right .menu-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.menu-card{display:block;padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));color:inherit;text-decoration:none;border:1px solid rgba(255,255,255,0.03)}
+.menu-card small{display:block;color:var(--muted);margin-top:6px}
+.hero h1{margin:0 0 12px;font-size:2.2rem;letter-spacing:0.6px}
+.hero p{color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:10px 18px;background:var(--accent);color:white;border:none;border-radius:8px;text-decoration:none;cursor:pointer;box-shadow:0 6px 18px rgba(123,97,255,0.14)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+.features article{background:var(--card);padding:18px;border-radius:10px}
+.foot{margin-top:28px;text-align:center;color:var(--muted)}
+.muted{color:var(--muted);text-decoration:none}
+
+/* Puzzle styles */
+.puzzle-container{padding-top:18px}
+.topbar{margin-bottom:16px}
+.puzzle-layout{display:grid;grid-template-columns:260px 1fr;gap:20px}
+.sidebar{background:transparent;padding:8px}
+.puzzle-list{list-style:none;padding:8px;margin:0}
+.puzzle-list li{padding:8px;border-radius:8px;margin-bottom:6px;background:rgba(255,255,255,0.02);cursor:pointer}
+.puzzle-list li.locked{opacity:0.5;pointer-events:none;cursor:default}
+.puzzle-list li.solved{box-shadow:inset 0 0 0 2px rgba(106,255,170,0.06);border-left:4px solid #06d6a0}
+.puzzle-list li.active{outline:2px solid var(--accent)}
+.card{background:var(--card);padding:20px;border-radius:12px}
+.puzzle-body{color:var(--muted);min-height:120px}
+input#answer{width:100%;padding:12px;margin-top:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:var(--glass);color:inherit}
+.controls{display:flex;gap:10px;margin-top:12px}
+.feedback{margin-top:12px;min-height:28px}
+.feedback.error{color:#ff7b7b}
+.feedback.success{color:#b6ffb2}
+
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(0deg, rgba(3,6,12,0.6), rgba(3,6,12,0.6));}
+.hidden{display:none}
+.modal-card{background:linear-gradient(180deg,#0d1720,#081018);padding:22px;border-radius:12px;min-width:280px;text-align:center}
+
+/* Confetti */
+.confetti-piece{
+  position:fixed;left:50%;top:50%;width:10px;height:14px;opacity:0;pointer-events:none;transform-origin:center;z-index:9999;
+}
+
+/* Subtle animated background */
+.bg::before{
+  content:"";position:fixed;inset:0;background:radial-gradient(ellipse at center, rgba(123,97,255,0.06) 0%, transparent 40%), radial-gradient(ellipse at 20% 30%, rgba(123,97,255,0.03) 0%, transparent 20%);mix-blend-mode:overlay;pointer-events:none;opacity:0.9}
+
+/* Card entrance animation */
+.card{transform:translateY(6px);transition:transform .36s ease, box-shadow .36s ease}
+.card:hover{transform:translateY(0);box-shadow:0 12px 40px rgba(2,6,23,0.6)}
+
+/* Small responsive */
+@media (max-width:600px){.container{margin:24px 12px}.hero h1{font-size:1.6rem}}
